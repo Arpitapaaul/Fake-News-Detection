@@ -1,0 +1,29 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+
+# Node
+node_modules/
+frontend-app/node_modules/
+
+# Vite
+frontend-app/dist/
+
+# Python cache
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large trained models
+models/
+# Large trained models
+models/
+
+# Large dataset files
+data/*.csv
